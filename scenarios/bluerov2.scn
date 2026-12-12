@@ -147,10 +147,8 @@
 				<material name="Neutral"/>
 				<look name="blue"/>
 			</propeller>
-			<rotor_dynamics type="mechanical_pi">
-				<kp value="1.0"/>
-				<ki value="0.5"/>
-				<ilimit value="2.0"/>
+			<rotor_dynamics type="first_order">
+				<time_constant value="0.15"/>
 			</rotor_dynamics>
 			<thrust_model type="fluid_dynamics">
 				<thrust_coeff forward="0.167" reverse="0.167"/>
@@ -168,10 +166,8 @@
 				<material name="Neutral"/>
 				<look name="blue"/>
 			</propeller>
-			<rotor_dynamics type="mechanical_pi">
-				<kp value="1.0"/>
-				<ki value="0.5"/>
-				<ilimit value="2.0"/>
+			<rotor_dynamics type="first_order">
+				<time_constant value="0.15"/>
 			</rotor_dynamics>
 			<thrust_model type="fluid_dynamics">
 				<thrust_coeff forward="0.167" reverse="0.167"/>
@@ -189,10 +185,8 @@
 				<material name="Neutral"/>
 				<look name="blue"/>
 			</propeller>
-			<rotor_dynamics type="mechanical_pi">
-				<kp value="1.0"/>
-				<ki value="0.5"/>
-				<ilimit value="2.0"/>
+			<rotor_dynamics type="first_order">
+				<time_constant value="0.15"/>
 			</rotor_dynamics>
 			<thrust_model type="fluid_dynamics">
 				<thrust_coeff forward="0.167" reverse="0.167"/>
@@ -210,10 +204,8 @@
 				<material name="Neutral"/>
 				<look name="blue"/>
 			</propeller>
-			<rotor_dynamics type="mechanical_pi">
-				<kp value="1.0"/>
-				<ki value="0.5"/>
-				<ilimit value="2.0"/>
+			<rotor_dynamics type="first_order">
+				<time_constant value="0.15"/>
 			</rotor_dynamics>
 			<thrust_model type="fluid_dynamics">
 				<thrust_coeff forward="0.167" reverse="0.167"/>
@@ -231,10 +223,8 @@
 				<material name="Neutral"/>
 				<look name="blue"/>
 			</propeller>
-			<rotor_dynamics type="mechanical_pi">
-				<kp value="1.0"/>
-				<ki value="0.5"/>
-				<ilimit value="2.0"/>
+			<rotor_dynamics type="first_order">
+				<time_constant value="0.15"/>
 			</rotor_dynamics>
 			<thrust_model type="fluid_dynamics">
 				<thrust_coeff forward="0.167" reverse="0.167"/>
@@ -252,10 +242,8 @@
 				<material name="Neutral"/>
 				<look name="blue"/>
 			</propeller>
-			<rotor_dynamics type="mechanical_pi">
-				<kp value="1.0"/>
-				<ki value="0.5"/>
-				<ilimit value="2.0"/>
+			<rotor_dynamics type="first_order">
+				<time_constant value="0.15"/>
 			</rotor_dynamics>
 			<thrust_model type="fluid_dynamics">
 				<thrust_coeff forward="0.167" reverse="0.167"/>
@@ -273,10 +261,8 @@
 				<material name="Neutral"/>
 				<look name="blue"/>
 			</propeller>
-			<rotor_dynamics type="mechanical_pi">
-				<kp value="1.0"/>
-				<ki value="0.5"/>
-				<ilimit value="2.0"/>
+			<rotor_dynamics type="first_order">
+				<time_constant value="0.15"/>
 			</rotor_dynamics>
 			<thrust_model type="fluid_dynamics">
 				<thrust_coeff forward="0.167" reverse="0.167"/>
@@ -294,10 +280,8 @@
 				<material name="Neutral"/>
 				<look name="blue"/>
 			</propeller>
-			<rotor_dynamics type="mechanical_pi">
-				<kp value="1.0"/>
-				<ki value="0.5"/>
-				<ilimit value="2.0"/>
+			<rotor_dynamics type="first_order">
+				<time_constant value="0.15"/>
 			</rotor_dynamics>
 			<thrust_model type="fluid_dynamics">
 				<thrust_coeff forward="0.167" reverse="0.167"/>
