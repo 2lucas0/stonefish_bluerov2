@@ -414,6 +414,6 @@
 		<world_transform xyz="$(arg position)" rpy="$(arg orientation)"/>
 		
 		<ros_subscriber thrusters="/$(arg vehicle_name)/setpoint/pwm"/>
-		<!-- <ros_publisher thrusters="/$(arg vehicle_name)/thruster_state"/> -->
+		<ros_publisher thrusters="/$(arg vehicle_name)/thruster_state"/>
 	</robot>
 </scenario>
