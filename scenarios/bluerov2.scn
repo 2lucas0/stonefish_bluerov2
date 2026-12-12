@@ -22,7 +22,7 @@
 				<compound_transform rpy="0 0.0 0.0" xyz="-0.0 0.0 0.0"/>
 			</external_part>
 
-			<external_part name="HeavyFit" type="model" physics="submerged" buoyant="false">
+			<external_part name="HeavyFit" type="model" physics="floating" buoyant="false">
 				<physical>
 					<mesh filename="bluerov2/bluerov2_ring.obj" scale="1"/>
 					<origin rpy="0.0 0.0 0.0" xyz="0.0 0.0 0.03"/>
